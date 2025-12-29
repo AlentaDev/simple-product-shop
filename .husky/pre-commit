@@ -1,0 +1,9 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+echo "🔍 Running pre-commit checks..."
+
+echo "🛡️ Running quality (lint + typecheck + unit tests)..."
+pnpm quality || exit 1
+
+echo "✅ Pre-commit checks passed!"
