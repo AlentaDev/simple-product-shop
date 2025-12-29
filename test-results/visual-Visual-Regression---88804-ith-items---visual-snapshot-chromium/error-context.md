@@ -1,0 +1,128 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - heading "Simple Product Shop" [level=1] [ref=e7]
+        - generic [ref=e8]:
+          - button "Toggle login demo" [ref=e9]: Login Demo
+          - button "Test Error" [ref=e10]
+          - img [ref=e11]
+          - generic "Cart has 4 items" [ref=e13]: "4"
+    - main [ref=e14]:
+      - generic [ref=e15]:
+        - generic [ref=e17]:
+          - heading "Products" [level=2] [ref=e18]
+          - generic [ref=e19]:
+            - generic [ref=e20]:
+              - img "Wireless Headphones" [ref=e21]
+              - generic [ref=e22]:
+                - heading "Wireless Headphones" [level=3] [ref=e23]
+                - paragraph [ref=e24]: Premium noise-canceling wireless headphones with 30-hour battery life
+                - paragraph [ref=e25]: $79.99
+                - button "Add to Cart" [ref=e26]
+            - generic [ref=e27]:
+              - img "Smart Watch" [ref=e28]
+              - generic [ref=e29]:
+                - heading "Smart Watch" [level=3] [ref=e30]
+                - paragraph [ref=e31]: Fitness tracking smartwatch with heart rate monitor and GPS
+                - paragraph [ref=e32]: $199.99
+                - button "Add to Cart" [ref=e33]
+            - generic [ref=e34]:
+              - img "Laptop Stand" [ref=e35]
+              - generic [ref=e36]:
+                - heading "Laptop Stand" [level=3] [ref=e37]
+                - paragraph [ref=e38]: Ergonomic aluminum laptop stand with adjustable height
+                - paragraph [ref=e39]: $49.99
+                - button "Add to Cart" [ref=e40]
+            - generic [ref=e41]:
+              - img "Mechanical Keyboard" [ref=e42]
+              - generic [ref=e43]:
+                - heading "Mechanical Keyboard" [level=3] [ref=e44]
+                - paragraph [ref=e45]: RGB backlit mechanical keyboard with blue switches
+                - paragraph [ref=e46]: $129.99
+                - button "Add to Cart" [ref=e47]
+            - generic [ref=e48]:
+              - img "USB-C Hub" [ref=e49]
+              - generic [ref=e50]:
+                - heading "USB-C Hub" [level=3] [ref=e51]
+                - paragraph [ref=e52]: 7-in-1 USB-C hub with HDMI, USB 3.0, and SD card reader
+                - paragraph [ref=e53]: $39.99
+                - button "Add to Cart" [ref=e54]
+            - generic [ref=e55]:
+              - img "4K Webcam" [ref=e56]
+              - generic [ref=e57]:
+                - heading "4K Webcam" [level=3] [ref=e58]
+                - paragraph [ref=e59]: Ultra HD 4K webcam with auto-focus and built-in microphone
+                - paragraph [ref=e60]: $89.99
+                - button "Add to Cart" [ref=e61]
+        - generic [ref=e63]:
+          - generic [ref=e64]: "Cart updated. Items: 4. Total: $416.47."
+          - generic [ref=e65]:
+            - heading "Shopping Cart" [level=1] [ref=e66]
+            - generic "Cart has 4 items" [ref=e67]: "4"
+          - generic [ref=e68]:
+            - generic [ref=e69]:
+              - img "Wireless Headphones" [ref=e70]
+              - generic [ref=e71]:
+                - heading "Wireless Headphones" [level=3] [ref=e72]
+                - paragraph [ref=e73]: $79.99
+              - generic [ref=e74]:
+                - button "Decrease quantity of Wireless Headphones" [ref=e75]: "-"
+                - generic [ref=e76]: "2"
+                - button "Increase quantity of Wireless Headphones" [ref=e77]: +
+              - generic [ref=e78]:
+                - paragraph [ref=e79]: $159.98
+                - button "Remove item Wireless Headphones from cart" [ref=e80]: Remove
+            - generic [ref=e81]:
+              - img "Smart Watch" [ref=e82]
+              - generic [ref=e83]:
+                - heading "Smart Watch" [level=3] [ref=e84]
+                - paragraph [ref=e85]: $199.99
+              - generic [ref=e86]:
+                - button "Decrease quantity of Smart Watch" [disabled] [ref=e87]: "-"
+                - generic [ref=e88]: "1"
+                - button "Increase quantity of Smart Watch" [ref=e89]: +
+              - generic [ref=e90]:
+                - paragraph [ref=e91]: $199.99
+                - button "Remove item Smart Watch from cart" [ref=e92]: Remove
+            - generic [ref=e93]:
+              - img "Mechanical Keyboard" [ref=e94]
+              - generic [ref=e95]:
+                - heading "Mechanical Keyboard" [level=3] [ref=e96]
+                - paragraph [ref=e97]: $129.99
+              - generic [ref=e98]:
+                - button "Decrease quantity of Mechanical Keyboard" [disabled] [ref=e99]: "-"
+                - generic [ref=e100]: "1"
+                - button "Increase quantity of Mechanical Keyboard" [ref=e101]: +
+              - generic [ref=e102]:
+                - paragraph [ref=e103]: $129.99
+                - button "Remove item Mechanical Keyboard from cart" [ref=e104]: Remove
+          - generic [ref=e105]:
+            - generic [ref=e106]:
+              - generic [ref=e107]: Subtotal
+              - generic [ref=e108]: $489.96
+            - generic [ref=e110]:
+              - generic [ref=e111]: Order Discount
+              - generic [ref=e112]: "-$73.49"
+            - generic [ref=e113]:
+              - generic [ref=e114]: Total
+              - generic [ref=e115]: $416.47
+            - button "Checkout" [ref=e116]
+            - paragraph [ref=e117]: 4 items in cart
+  - generic "Notifications" [ref=e118]:
+    - alert [ref=e119]:
+      - generic [ref=e120]: Wireless Headphones added to cart
+      - button "Close notification" [ref=e121] [cursor=pointer]: Close
+    - alert [ref=e122]:
+      - generic [ref=e123]: Smart Watch added to cart
+      - button "Close notification" [ref=e124] [cursor=pointer]: Close
+    - alert [ref=e125]:
+      - generic [ref=e126]: Mechanical Keyboard added to cart
+      - button "Close notification" [ref=e127] [cursor=pointer]: Close
+    - alert [ref=e128]:
+      - generic [ref=e129]: Wireless Headphones added to cart
+      - button "Close notification" [ref=e130] [cursor=pointer]: Close
+```
