@@ -43,7 +43,7 @@
                 - heading "Mechanical Keyboard" [level=3] [ref=e44]
                 - paragraph [ref=e45]: RGB backlit mechanical keyboard with blue switches
                 - paragraph [ref=e46]: $129.99
-                - button "Add to Cart" [ref=e47]
+                - button "Added!" [ref=e47]
             - generic [ref=e48]:
               - img "USB-C Hub" [ref=e49]
               - generic [ref=e50]:
